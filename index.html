@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Class - Fashion & Clothes Vocabulary</title>
+    
+    <!-- Google Fonts: Poppins for a friendly, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#7C83FD',
+                        secondary: '#96BAFF',
+                        dark: '#1e293b',
+                        light: '#f8fafc',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(124, 131, 253, 0.3)',
+                        'card': '0 20px 40px -5px rgba(0,0,0,0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Animations */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: float 6s ease-in-out infinite;
+            animation-delay: 2s;
+        }
+        
+        /* Gradient Text */
+        .text-gradient {
+            background: linear-gradient(135deg, #7C83FD, #96BAFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Blob Background */
+        .blob-bg {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.4;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-700 bg-slate-50 overflow-x-hidden">
+
+    <!-- Background Blobs for Aesthetic -->
+    <div class="blob-bg bg-primary w-96 h-96 rounded-full top-0 left-[-100px]"></div>
+    <div class="blob-bg bg-secondary w-96 h-96 rounded-full top-[20%] right-[-100px]"></div>
+
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-card" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-xl font-bold shadow-soft">
+                        <i class="ph-fill ph-student"></i>
+                    </div>
+                    <span class="font-bold text-xl text-dark">Eng<span class="text-primary">Vocab</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#tentang" class="text-slate-600 hover:text-primary font-medium transition-colors">Tentang</a>
+                    <a href="#materi" class="text-slate-600 hover:text-primary font-medium transition-colors">Materi</a>
+                    <a href="#jadwal" class="text-slate-600 hover:text-primary font-medium transition-colors">Jadwal</a>
+                    <a href="#faq" class="text-slate-600 hover:text-primary font-medium transition-colors">FAQ</a>
+                    <a href="#daftar" class="bg-primary hover:bg-indigo-600 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-soft hover:shadow-lg transform hover:-translate-y-0.5">Daftar Kelas</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-dark p-2" id="mobile-menu-btn">
+                        <i class="ph ph-list text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white border-t border-slate-100" id="mobile-menu">
+            <div class="px-4 pt-2 pb-6 space-y-2 shadow-xl">
+                <a href="#tentang" class="block px-3 py-2 text-slate-600 font-medium">Tentang</a>
+                <a href="#materi" class="block px-3 py-2 text-slate-600 font-medium">Materi</a>
+                <a href="#jadwal" class="block px-3 py-2 text-slate-600 font-medium">Jadwal</a>
+                <a href="#faq" class="block px-3 py-2 text-slate-600 font-medium">FAQ</a>
+                <a href="#daftar" class="block w-full text-center mt-4 bg-primary text-white px-6 py-3 rounded-full font-medium">Daftar Kelas</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 lg:pt-40 lg:pb-28 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Hero Text -->
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/20 text-primary font-semibold text-sm mb-6 border border-secondary/30">
+                        <i class="ph-fill ph-sparkle"></i> Fun English Learning
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-dark leading-[1.2] mb-6">
+                        Belajar Vocabulary Pakaian Jadi <span class="text-gradient">Lebih Seru!</span> 👕✨
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed max-w-lg">
+                        Ikuti kelas online via Zoom untuk belajar kosakata bahasa Inggris tentang pakaian dengan cara interaktif, fun, dan mudah dipahami untuk pemula.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 mb-10">
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm border border-slate-100">
+                            <i class="ph-fill ph-video-camera text-primary text-xl"></i>
+                            <span class="text-sm font-medium">Online via Zoom</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm border border-slate-100">
+                            <i class="ph-fill ph-baby text-primary text-xl"></i>
+                            <span class="text-sm font-medium">Cocok untuk pemula</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm border border-slate-100">
+                            <i class="ph-fill ph-game-controller text-primary text-xl"></i>
+                            <span class="text-sm font-medium">Kelas interaktif</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm border border-slate-100">
+                            <i class="ph-fill ph-clock text-primary text-xl"></i>
+                            <span class="text-sm font-medium">Durasi 60 menit</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#daftar" class="bg-primary hover:bg-indigo-600 text-white text-center px-8 py-4 rounded-full font-bold text-lg transition-all shadow-soft hover:shadow-lg transform hover:-translate-y-1">
+                            Daftar Sekarang <i class="ph-bold ph-arrow-right ml-2 inline-block"></i>
+                        </a>
+                        <a href="#materi" class="bg-white hover:bg-slate-50 text-slate-700 border-2 border-slate-200 text-center px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:-translate-y-1">
+                            Lihat Materi
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image / Illustration -->
+                <div class="relative lg:h-[600px] flex justify-center items-center" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <!-- Main Blob Base -->
+                    <div class="absolute w-[300px] h-[300px] md:w-[450px] md:h-[450px] bg-gradient-to-tr from-secondary to-primary rounded-full blur-3xl opacity-30"></div>
+                    
+                    <!-- Floating Elements -->
+                    <div class="relative w-full max-w-md aspect-square">
+                        <!-- Center Main Card -->
+                        <div class="absolute inset-0 m-auto w-64 h-80 bg-white rounded-3xl shadow-2xl p-6 border border-slate-100 flex flex-col items-center justify-center z-10 animate-float">
+                            <div class="w-32 h-32 bg-secondary/20 rounded-full flex items-center justify-center mb-6">
+                                <span class="text-6xl">👗</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-dark text-center">Fashion<br>Vocabulary</h3>
+                            <div class="mt-4 px-4 py-1.5 bg-green-100 text-green-700 text-xs font-bold rounded-full uppercase tracking-wider">Beginner Class</div>
+                        </div>
+
+                        <!-- Small Floating Cards -->
+                        <div class="absolute top-10 right-0 md:-right-10 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 z-20 animate-float-delayed">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-xl">👟</div>
+                            <div>
+                                <p class="text-sm font-bold text-dark">Sneakers</p>
+                                <p class="text-xs text-slate-500">/ˈsniː.kɚz/</p>
+                            </div>
+                        </div>
+
+                        <div class="absolute bottom-20 left-0 md:-left-12 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 z-20 animate-float" style="animation-delay: 1s;">
+                            <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-xl">🧢</div>
+                            <div>
+                                <p class="text-sm font-bold text-dark">Hat</p>
+                                <p class="text-xs text-slate-500">/hæt/</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="py-20 bg-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <h2 class="text-sm font-bold text-primary tracking-widest uppercase mb-3">Tentang Kelas</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-dark mb-6">Belajar Bahasa Inggris Tanpa Beban! 🎈</h3>
+            <p class="text-lg text-slate-600 leading-relaxed mb-10">
+                Kelas ini didesain khusus untuk membantu kamu mempelajari nama-nama pakaian dan aksesoris fashion dalam bahasa Inggris. Tidak hanya sekadar menghafal, kita akan berlatih <b>pronunciation (pengucapan)</b> dan <b>speaking sederhana</b> dengan metode yang santai, interaktif, dan pastinya menyenangkan melalui Zoom.
+            </p>
+            <div class="inline-block bg-secondary/10 p-4 rounded-2xl border border-secondary/30">
+                <p class="text-primary font-medium italic">"Belajar bahasa baru harusnya menyenangkan, bukan menakutkan!"</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="materi" class="py-20 bg-slate-50 relative">
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-secondary rounded-full filter blur-[100px] opacity-30"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-sm font-bold text-primary tracking-widest uppercase mb-3">Materi Belajar</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark">Apa Saja yang Akan Kita Pelajari? 📚</h3>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 mx-auto bg-blue-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">👕</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">T-shirt</h4>
+                    <p class="text-sm text-slate-500">Kaos & Atasan</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="150">
+                    <div class="w-16 h-16 mx-auto bg-indigo-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">🧥</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">Jacket</h4>
+                    <p class="text-sm text-slate-500">Luaran & Mantel</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 mx-auto bg-pink-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">👗</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">Dress</h4>
+                    <p class="text-sm text-slate-500">Gaun & Pakaian Wanita</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="250">
+                    <div class="w-16 h-16 mx-auto bg-yellow-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">👞</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">Shoes</h4>
+                    <p class="text-sm text-slate-500">Sepatu & Alas Kaki</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 mx-auto bg-green-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">👒</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">Hat</h4>
+                    <p class="text-sm text-slate-500">Topi & Aksesoris Kepala</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="350">
+                    <div class="w-16 h-16 mx-auto bg-purple-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">👗</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">Skirt</h4>
+                    <p class="text-sm text-slate-500">Rok & Bawahan</p>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-16 h-16 mx-auto bg-orange-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">✨</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">Combinations</h4>
+                    <p class="text-sm text-slate-500">Kombinasi Outfit</p>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center group" data-aos="fade-up" data-aos-delay="450">
+                    <div class="w-16 h-16 mx-auto bg-teal-50 rounded-2xl flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">💬</div>
+                    <h4 class="font-bold text-dark text-lg mb-1">Daily Vocab</h4>
+                    <p class="text-sm text-slate-500">Kosakata Sehari-hari</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-sm font-bold text-primary tracking-widest uppercase mb-3">Keunggulan</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark">Kenapa Harus Ikut Kelas Ini? 🌟</h3>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 rounded-3xl bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-slate-100 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-primary rounded-2xl flex items-center justify-center text-white text-2xl mb-6 group-hover:rotate-6 transition-transform">
+                        <i class="ph-fill ph-users-three"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">Belajar Interaktif</h4>
+                    <p class="text-slate-600 leading-relaxed">Diskusi dua arah, tanya jawab langsung, dan praktek bersama teman sekelas.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 rounded-3xl bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-slate-100 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-secondary rounded-2xl flex items-center justify-center text-white text-2xl mb-6 group-hover:rotate-6 transition-transform">
+                        <i class="ph-fill ph-game-controller"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">Quiz & Game Seru</h4>
+                    <p class="text-slate-600 leading-relaxed">Belajar tidak membosankan dengan kuis interaktif dan mini-games di akhir sesi.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 rounded-3xl bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-slate-100 group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-[#a78bfa] rounded-2xl flex items-center justify-center text-white text-2xl mb-6 group-hover:rotate-6 transition-transform">
+                        <i class="ph-fill ph-chat-centered-text"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">Practice Speaking</h4>
+                    <p class="text-slate-600 leading-relaxed">Langsung mempraktikkan kosakata yang dipelajari untuk melatih kepercayaan diri.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-8 rounded-3xl bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-slate-100 group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-14 h-14 bg-[#fbbf24] rounded-2xl flex items-center justify-center text-white text-2xl mb-6 group-hover:rotate-6 transition-transform">
+                        <i class="ph-fill ph-baby"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">Friendly untuk Beginner</h4>
+                    <p class="text-slate-600 leading-relaxed">Materi diajarkan dari dasar banget. Jangan takut salah, kita belajar sama-sama!</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="p-8 rounded-3xl bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-slate-100 group" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-14 h-14 bg-[#34d399] rounded-2xl flex items-center justify-center text-white text-2xl mb-6 group-hover:rotate-6 transition-transform">
+                        <i class="ph-fill ph-coffee"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">Belajar Santai</h4>
+                    <p class="text-slate-600 leading-relaxed">Suasana kelas yang tidak kaku. Siapkan camilan dan minuman favoritmu!</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="p-8 rounded-3xl bg-slate-50 hover:bg-white hover:shadow-xl transition-all duration-300 border border-transparent hover:border-slate-100 group" data-aos="fade-up" data-aos-delay="600">
+                    <div class="w-14 h-14 bg-[#f472b6] rounded-2xl flex items-center justify-center text-white text-2xl mb-6 group-hover:rotate-6 transition-transform">
+                        <i class="ph-fill ph-video-camera"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">Live via Zoom</h4>
+                    <p class="text-slate-600 leading-relaxed">Bisa diikuti dari mana saja! Cukup bermodalkan HP/Laptop dan koneksi internet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="jadwal" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Jadwal Card -->
+                <div data-aos="fade-right">
+                    <h2 class="text-sm font-bold text-primary tracking-widest uppercase mb-3">Informasi Kelas</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-dark mb-8">Jadwal & Pelaksanaan 🗓️</h3>
+                    
+                    <div class="bg-gradient-to-br from-primary to-secondary rounded-3xl p-1 shadow-soft">
+                        <div class="bg-white rounded-[23px] p-8 h-full">
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center text-primary shrink-0">
+                                        <i class="ph-bold ph-calendar-blank text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-slate-500 font-medium">Tanggal Pelaksanaan</p>
+                                        <p class="text-xl font-bold text-dark">Belum Tau (Segera Hadir)</p>
+                                    </div>
+                                </div>
+                                <div class="w-full h-px bg-slate-100"></div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center text-primary shrink-0">
+                                        <i class="ph-bold ph-clock text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-slate-500 font-medium">Waktu</p>
+                                        <p class="text-xl font-bold text-dark">Belum Tau</p>
+                                    </div>
+                                </div>
+                                <div class="w-full h-px bg-slate-100"></div>
+
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center text-primary shrink-0">
+                                        <i class="ph-bold ph-video-camera text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-slate-500 font-medium">Platform</p>
+                                        <p class="text-xl font-bold text-dark">Zoom Meeting</p>
+                                    </div>
+                                </div>
+                                <div class="w-full h-px bg-slate-100"></div>
+
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center text-primary shrink-0">
+                                        <i class="ph-bold ph-hourglass text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-slate-500 font-medium">Durasi Belajar</p>
+                                        <p class="text-xl font-bold text-dark">60 Menit</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profil Pengajar -->
+                <div data-aos="fade-left">
+                    <div class="bg-white rounded-3xl p-8 shadow-card border border-slate-100">
+                        <div class="flex flex-col items-center text-center">
+                            <div class="relative w-32 h-32 mb-6">
+                                <!-- Placeholder Avatar since we don't have real photo -->
+                                <img src="https://ui-avatars.com/api/?name=Ubaidillah+Syifa+Ahmad&background=96BAFF&color=fff&size=200&bold=true" alt="Ubaidillah Syifa Ahmad" class="w-full h-full object-cover rounded-full shadow-lg border-4 border-white">
+                                <div class="absolute -bottom-2 -right-2 bg-yellow-400 w-10 h-10 rounded-full flex items-center justify-center text-white text-xl border-4 border-white shadow-sm">
+                                    👋
+                                </div>
+                            </div>
+                            <span class="bg-primary/10 text-primary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">Pengajar Kelas</span>
+                            <h3 class="text-2xl font-bold text-dark mb-2">Ubaidillah Syifa Ahmad</h3>
+                            
+                            <!-- Bio diinstruksikan kosong dulu, tapi kita beri placeholder garis atau teks singkat agar UI tidak rusak -->
+                            <p class="text-slate-500 leading-relaxed mb-6 italic">
+                                "Tutor bahasa Inggris yang siap membantu kamu menguasai vocabulary dengan cara yang asyik dan tidak membosankan."
+                            </p>
+                            
+                            <div class="flex gap-3 justify-center w-full">
+                                <a href="https://instagram.com/syi_ahmmad" target="_blank" class="w-10 h-10 bg-slate-50 hover:bg-pink-50 hover:text-pink-600 rounded-full flex items-center justify-center text-slate-600 transition-colors">
+                                    <i class="ph-fill ph-instagram-logo text-xl"></i>
+                                </a>
+                                <a href="mailto:ubedahmmad@gmail.com" class="w-10 h-10 bg-slate-50 hover:bg-blue-50 hover:text-blue-600 rounded-full flex items-center justify-center text-slate-600 transition-colors">
+                                    <i class="ph-fill ph-envelope text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-sm font-bold text-primary tracking-widest uppercase mb-3">Kata Mereka</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark">Testimoni Siswa 💬</h3>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Testi 1 -->
+                <div class="bg-slate-50 rounded-3xl p-8 relative" data-aos="fade-up" data-aos-delay="100">
+                    <i class="ph-fill ph-quotes text-5xl text-primary/20 absolute top-6 right-6"></i>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-dark font-medium text-lg leading-relaxed mb-6">"Belajarnya seru banget dan gampang dipahami!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold">A</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Amel</h5>
+                            <p class="text-xs text-slate-500">Siswa SMA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 2 -->
+                <div class="bg-slate-50 rounded-3xl p-8 relative" data-aos="fade-up" data-aos-delay="200">
+                    <i class="ph-fill ph-quotes text-5xl text-primary/20 absolute top-6 right-6"></i>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-dark font-medium text-lg leading-relaxed mb-6">"Kelasnya santai tapi tetap banyak ilmu. Worth it banget buat dicoba!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 font-bold">R</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Rizky</h5>
+                            <p class="text-xs text-slate-500">Mahasiswa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="bg-slate-50 rounded-3xl p-8 relative" data-aos="fade-up" data-aos-delay="300">
+                    <i class="ph-fill ph-quotes text-5xl text-primary/20 absolute top-6 right-6"></i>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-dark font-medium text-lg leading-relaxed mb-6">"Aku jadi lebih pede ngomong bahasa Inggris, apalagi soal fashion."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-pink-100 rounded-full flex items-center justify-center text-pink-600 font-bold">N</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Nisa</h5>
+                            <p class="text-xs text-slate-500">Karyawan Swasta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-slate-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-sm font-bold text-primary tracking-widest uppercase mb-3">Tanya Jawab</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark">Frequently Asked Questions ❓</h3>
+            </div>
+
+            <div class="space-y-4" data-aos="fade-up" data-aos-delay="100">
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-dark">Apakah cocok untuk pemula?</span>
+                        <i class="ph-bold ph-caret-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5">
+                        <p class="text-slate-600">Sangat cocok! Kelas ini memang didesain khusus dari dasar, jadi kamu tidak perlu khawatir tertinggal. Kita akan belajar pelan-pelan bersama.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-dark">Apakah perlu bisa bahasa Inggris dulu?</span>
+                        <i class="ph-bold ph-caret-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5">
+                        <p class="text-slate-600">Tidak perlu. Justru kelas ini ada untuk membantu kamu mulai belajar. Yang penting ada kemauan untuk belajar dan praktik.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-dark">Apakah kelas direkam?</span>
+                        <i class="ph-bold ph-caret-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5">
+                        <p class="text-slate-600">Ya, setiap sesi kelas via Zoom akan direkam. Jadi jika kamu berhalangan hadir atau ingin mengulang materi, kamu bisa menonton tayangan ulangnya.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-dark">Bagaimana cara join Zoom?</span>
+                        <i class="ph-bold ph-caret-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5">
+                        <p class="text-slate-600">Setelah mendaftar, link Zoom akan dikirimkan melalui grup WhatsApp kelas atau via email H-1 sebelum kelas dimulai.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="daftar" class="py-24 relative overflow-hidden">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 bg-gradient-to-r from-primary to-secondary z-0"></div>
+        
+        <!-- Decorative Shapes -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-white opacity-10 rounded-full blur-2xl -mt-20 -mr-20 z-0"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-white opacity-10 rounded-full blur-3xl -mb-20 -ml-20 z-0"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10" data-aos="zoom-in">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6 leading-tight">
+                Yuk tingkatkan vocabulary bahasa Inggrismu sekarang juga! ✨
+            </h2>
+            <p class="text-white/90 text-lg mb-10 max-w-2xl mx-auto">
+                Jangan lewatkan kesempatan belajar seru bareng teman-teman baru. Kuota kelas terbatas lho!
+            </p>
+            
+            <a href="https://wa.me/6289649982681?text=Halo%20Kak%20Ubed,%20saya%20tertarik%20untuk%20daftar%20kelas%20Vocabulary%20Pakaian." target="_blank" class="inline-block bg-white text-primary px-10 py-5 rounded-full font-bold text-lg shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 hover:scale-105">
+                <i class="ph-bold ph-video-camera mr-2"></i> Join Zoom Class
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark pt-16 pb-8 text-slate-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+                            <i class="ph-fill ph-student"></i>
+                        </div>
+                        <span class="font-bold text-xl text-white">Eng<span class="text-primary">Vocab</span></span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Platform belajar bahasa Inggris online yang fun, interaktif, dan mudah dipahami khusus untuk pemula.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Menu Bantuan</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#tentang" class="hover:text-primary transition-colors">Tentang Kelas</a></li>
+                        <li><a href="#materi" class="hover:text-primary transition-colors">Materi Belajar</a></li>
+                        <li><a href="#jadwal" class="hover:text-primary transition-colors">Jadwal Kelas</a></li>
+                        <li><a href="#faq" class="hover:text-primary transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Hubungi Kami</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-3">
+                            <i class="ph-fill ph-whatsapp-logo text-xl text-green-400"></i>
+                            <a href="https://wa.me/6289649982681" target="_blank" class="hover:text-white transition-colors">0896-4998-2681</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="ph-fill ph-instagram-logo text-xl text-pink-400"></i>
+                            <a href="https://instagram.com/syi_ahmmad" target="_blank" class="hover:text-white transition-colors">@syi_ahmmad</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="ph-fill ph-envelope text-xl text-blue-400"></i>
+                            <a href="mailto:ubedahmmad@gmail.com" class="hover:text-white transition-colors">ubedahmmad@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-700 pt-8 text-center text-sm text-slate-500">
+                <p>&copy; 2026 EngVocab by Ubaidillah Syifa Ahmad. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Initialize AOS Animation
+        AOS.init({
+            once: true, // whether animation should happen only once - while scrolling down
+            offset: 50, // offset (in px) from the original trigger point
+        });
+
+        // FAQ Toggle Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqButtons = document.querySelectorAll('.faq-button');
+            
+            faqButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    const icon = button.querySelector('i');
+                    
+                    // Toggle content visibility
+                    if (content.classList.contains('hidden')) {
+                        content.classList.remove('hidden');
+                        icon.classList.add('rotate-180');
+                    } else {
+                        content.classList.add('hidden');
+                        icon.classList.remove('rotate-180');
+                    }
+                });
+            });
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu on link click
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Navbar shadow on scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    navbar.classList.add('shadow-md');
+                } else {
+                    navbar.classList.remove('shadow-md');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
